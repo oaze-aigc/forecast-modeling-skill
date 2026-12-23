@@ -1,0 +1,6 @@
+name: "forecast_modeling"
+title: "Forecast Modeling"
+description: "触发词「帮我做预测」。时间序列与业务预测：基线模型、时间切分与滚动回测、MAE/RMSE/MAPE 评估、预测区间与不确定性，严防数据泄漏，不把预测当承诺。Forecasting with naive baselines, time-based backtesting, error metrics and prediction intervals; no leakage, no false certainty."
+category: "Data analysis"
+include_in_prompt: true
+version: "0.1.0"
